@@ -33,6 +33,19 @@ assessment using the NIST Cybersecurity Framework
 - Sample information security policy
 - Executive risk remediation report
 
+## Portfolio Deliverables
+
+| Deliverable | Description |
+|---|---|
+| [Organization Profile](organization-profile.md) | Simulated organization and assessment scope |
+| [Asset Inventory](asset-inventory.md) | Critical organizational assets |
+| [Threat and Vulnerability Assessment](threat-vulnerability-assessment.md) | Hypothetical threats and vulnerabilities |
+| [Risk Register](risk-register.md) | Risk scoring and prioritization |
+| [Security Controls Assessment](security-controls-assessment.md) | NIST CSF 2.0 control recommendations |
+| [Information Security Policy](sample-information-security-policy.md) | Proposed security requirements |
+| [Risk Remediation Tracker](risk-remediation-tracker.md) | Risk ownership, actions, and timelines |
+| [Executive Remediation Report](executive-remediation-report.md) | Management recommendations and reporting |
+
 ## Disclaimer
 
 This is an independent educational cybersecurity
