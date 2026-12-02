@@ -25,14 +25,6 @@ assessment using the NIST Cybersecurity Framework
 5. Respond (RS)
 6. Recover (RC)
 
-## Planned Deliverables
-
-- Organizational cybersecurity assessment
-- Cybersecurity risk register
-- Security controls assessment
-- Sample information security policy
-- Executive risk remediation report
-
 ## Portfolio Deliverables
 
 | Deliverable | Description |
