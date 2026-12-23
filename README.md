@@ -62,5 +62,6 @@ is used.
 
 ## Project Status
 
-In progress — developed through incremental
-practical cybersecurity GRC exercises.
+Project Status: Completed — December 2026.
+
+Successfully completed an independent NIST CSF 2.0 cybersecurity governance, risk, and compliance simulation, including eight documented deliverables.
