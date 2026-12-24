@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "title": "NIST CSF 2.0 GRC Portfolio",
+  "status": "Completed",
+  "progress": "8 documented deliverables completed · December 2026",
+  "completed": [
+    "Completed simulated organizational asset and threat assessments",
+    "Documented risk register and security-control assessment",
+    "Prepared policy, remediation tracker, and executive report"
+  ],
+  "note": "Independent educational simulation; not an assessment of a real organization."
+}
